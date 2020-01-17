@@ -65,7 +65,7 @@ After compilation two folders are created ```bin/``` and ```.obj/```
 ## FAQ
 **Q:** Some of the jobs have status error AUGER-TIMEOUT, what can I do?
 
-**A:**  you can add time to the problematic jobs doing ```swif modify-jobs RICH_TC_\<run-number\> -time add 3h -problems AUGER-TIMEOUT```
+**A:**  you can add time to the problematic jobs doing ```swif modify-jobs RICH_TC_<run-number> -time add 3h -problems AUGER-TIMEOUT```
 
 **Q:** How to avoid the jobs that have finished with errors like, SWIF-USER-NON-ZERO in phase 0?
 
@@ -73,4 +73,4 @@ After compilation two folders are created ```bin/``` and ```.obj/```
 
 **Q:** How to fix jobs with status error AUGER-FAILED?
 
-**A:**  rerun the problematic jobs ```swif retry-jobs RICH_TC_\<run-number\> -problems AUGER-FAILED```
+**A:**  rerun the problematic jobs ```swif retry-jobs RICH_TC_<run-number> -problems AUGER-FAILED```
