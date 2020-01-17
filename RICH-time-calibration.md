@@ -26,10 +26,10 @@ Once you run the programs a folder for each run number will be created under the
 cd $RICHTIMECALIB/script
 ./send_richTimeCalib.py <path-to-calib-files or list-of-calib-files> <run-number>
 ```
-You will create and a workflow called RICH_TC_<run-number>.
+You will create and a workflow called RICH_TC_\<run-number\>.
 After finishing you will have a folder in ```$RICHTIMECALIB_OUTPATH``` named ```<run-number>```
 
-The structure inside ```$RICHTIMECALIB_OUTPATH/<run-number>``` is:
+The structure inside ```$RICHTIMECALIB_OUTPATH/\<run-number\>``` is:
 ```
 $RICHTIMECALIB_OUTPATH/<run-number>`
 ├── T0       # Histograms without corrections
@@ -65,7 +65,7 @@ After compilation two folders are created ```bin/``` and ```.obj/```
 ## FAQ
 **Q:** Some of the jobs have status error AUGER-TIMEOUT, what can I do?
 
-**A:**  you can add time to the problematic jobs doing ```swif modify-jobs RICH_TC_<run-number> -time add 3h -problems AUGER-TIMEOUT```
+**A:**  you can add time to the problematic jobs doing ```swif modify-jobs RICH_TC_\<run-number\> -time add 3h -problems AUGER-TIMEOUT```
 
 **Q:** How to avoid the jobs that have finished with errors like, SWIF-USER-NON-ZERO in phase 0?
 
@@ -73,4 +73,4 @@ After compilation two folders are created ```bin/``` and ```.obj/```
 
 **Q:** How to fix jobs with status error AUGER-FAILED?
 
-**A:**  rerun the problematic jobs ```swif retry-jobs RICH_TC_<run-number> -problems AUGER-FAILED```
+**A:**  rerun the problematic jobs ```swif retry-jobs RICH_TC_\<run-number\> -problems AUGER-FAILED```
