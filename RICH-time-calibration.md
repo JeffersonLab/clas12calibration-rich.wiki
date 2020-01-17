@@ -26,10 +26,10 @@ Once you run the programs a folder for each run number will be created under the
 cd $RICHTIMECALIB/script
 ./send_richTimeCalib.py <path-to-calib-files or list-of-calib-files> <run-number>
 ```
-You will create and a workflow called RICH_TC_\<run-number\>.
+You will create and a workflow called ```RICH_TC_<run-number>```.
 After finishing you will have a folder in ```$RICHTIMECALIB_OUTPATH``` named ```<run-number>```
 
-The structure inside ```$RICHTIMECALIB_OUTPATH/\<run-number\>``` is:
+The structure inside ```$RICHTIMECALIB_OUTPATH/<run-number>``` is:
 ```
 $RICHTIMECALIB_OUTPATH/<run-number>`
 ├── T0       # Histograms without corrections
