@@ -106,4 +106,4 @@ After compilation two folders are created ```bin/``` and ```.obj/```
 
 **Q:** How to avoid the jobs that have finished with errors like, SWIF-USER-NON-ZERO in phase 0?
 
-**A:**  you can exclude from your input list files with small size. Probably these files are corrupted from reconstruction.
+**A:**  you can exclude from your input list files with small size. Probably these files are corrupted from reconstruction, otherwise contact jlab user osoto.
